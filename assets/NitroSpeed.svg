@@ -1,0 +1,420 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="520"
+     viewBox="0 0 1200 520">
+
+  <defs>
+    <!-- METALLIC PALETTE -->
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0f1f1"/>
+      <stop offset=".18" stop-color="#858b8e"/>
+      <stop offset=".42" stop-color="#303639"/>
+      <stop offset=".68" stop-color="#b6bbbd"/>
+      <stop offset="1" stop-color="#444a4d"/>
+    </linearGradient>
+
+    <linearGradient id="steelLight" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#e4e6e7"/>
+      <stop offset=".35" stop-color="#777e82"/>
+      <stop offset=".7" stop-color="#292e31"/>
+      <stop offset="1" stop-color="#a8adaf"/>
+    </linearGradient>
+
+    <linearGradient id="darkMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#343a3e"/>
+      <stop offset=".5" stop-color="#111517"/>
+      <stop offset="1" stop-color="#555c60"/>
+    </linearGradient>
+
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101416"/>
+      <stop offset=".5" stop-color="#090c0e"/>
+      <stop offset="1" stop-color="#151a1d"/>
+    </linearGradient>
+
+    <linearGradient id="titleMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".48" stop-color="#c5c9ca"/>
+      <stop offset="1" stop-color="#777e81"/>
+    </linearGradient>
+
+    <!-- BRUSHED METAL -->
+    <pattern id="brushed" width="12" height="12"
+             patternUnits="userSpaceOnUse">
+      <path d="M0 1H12 M0 5H12 M0 9H12"
+            stroke="#ffffff" stroke-opacity=".055"
+            stroke-width=".5"/>
+      <path d="M0 3H12 M0 11H12"
+            stroke="#000000" stroke-opacity=".18"
+            stroke-width=".5"/>
+    </pattern>
+
+    <!-- TECHNICAL GRID -->
+    <pattern id="grid" width="40" height="40"
+             patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40"
+            fill="none" stroke="#aab2b6"
+            stroke-opacity=".065" stroke-width=".7"/>
+      <circle cx="0" cy="0" r="1"
+              fill="#aab2b6" opacity=".15"/>
+    </pattern>
+
+    <pattern id="microGrid" width="8" height="8"
+             patternUnits="userSpaceOnUse">
+      <path d="M8 0H0V8" fill="none"
+            stroke="#ffffff" stroke-opacity=".045"
+            stroke-width=".4"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect width="1200" height="520"/>
+    </clipPath>
+
+    <mask id="emblemCut">
+      <rect width="1200" height="520" fill="white"/>
+      <circle cx="932" cy="260" r="63" fill="black"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#frame)">
+
+    <!-- BACKGROUND -->
+    <rect width="1200" height="520" fill="url(#background)"/>
+    <rect width="1200" height="520" fill="url(#grid)"/>
+
+    <!-- CENTRAL ATMOSPHERE -->
+    <path d="M620 0H1200V520H620Z"
+          fill="url(#microGrid)" opacity=".7"/>
+
+    <path d="M580 0L850 0L710 520H440Z"
+          fill="#ffffff" opacity=".012"/>
+
+    <!-- CORNER FRAGMENTS: TOP LEFT -->
+    <path d="M0 0H250L174 24L118 84L0 144Z"
+          fill="url(#steel)"/>
+    <path d="M0 0H250L174 24L0 94Z"
+          fill="url(#brushed)"/>
+    <path d="M0 144L118 84L174 24L147 112L58 177Z"
+          fill="#171c1f" stroke="#62696d"
+          stroke-width="1"/>
+    <path d="M0 94L174 24L118 84L0 144Z"
+          fill="#aeb4b6" opacity=".12"/>
+    <path d="M0 144L147 112L58 177"
+          fill="none" stroke="#d3d7d8"
+          stroke-opacity=".45" stroke-width="1"/>
+
+    <!-- TOP RIGHT -->
+    <path d="M1200 0H1020L1076 45L1140 111L1200 148Z"
+          fill="url(#steelLight)"/>
+    <path d="M1200 0H1020L1076 45L1200 84Z"
+          fill="#d4d7d8" opacity=".18"/>
+    <path d="M1200 148L1140 111L1076 45L1104 131L1160 181Z"
+          fill="#1b2124" stroke="#747b7e"
+          stroke-width="1"/>
+    <path d="M1200 84L1076 45L1140 111L1200 148Z"
+          fill="url(#brushed)"/>
+
+    <!-- BOTTOM LEFT -->
+    <path d="M0 520H225L154 480L90 409L0 361Z"
+          fill="url(#steelLight)"/>
+    <path d="M0 520H225L154 480L0 438Z"
+          fill="url(#brushed)"/>
+    <path d="M0 361L90 409L154 480L126 393L54 329Z"
+          fill="#171c1f" stroke="#666e72"
+          stroke-width="1"/>
+    <path d="M0 438L154 480L90 409L0 361Z"
+          fill="#ffffff" opacity=".09"/>
+
+    <!-- BOTTOM RIGHT -->
+    <path d="M1200 520H970L1045 474L1114 405L1200 358Z"
+          fill="url(#steel)"/>
+    <path d="M1200 520H970L1045 474L1200 430Z"
+          fill="url(#brushed)"/>
+    <path d="M1200 358L1114 405L1045 474L1070 391L1147 327Z"
+          fill="#191f22" stroke="#737a7e"
+          stroke-width="1"/>
+    <path d="M1200 430L1045 474L1114 405L1200 358Z"
+          fill="#ffffff" opacity=".09"/>
+
+    <!-- SECONDARY MECHANICAL SHARDS -->
+    <path d="M0 192L72 154L43 224L0 250Z"
+          fill="url(#darkMetal)"/>
+    <path d="M1200 192L1128 154L1157 224L1200 250Z"
+          fill="url(#darkMetal)"/>
+    <path d="M0 294L44 270L82 306L0 344Z"
+          fill="#292f32"/>
+    <path d="M1200 294L1156 270L1118 306L1200 344Z"
+          fill="#292f32"/>
+
+    <path d="M44 0L63 0L0 67V43Z"
+          fill="#e1e4e5" opacity=".55"/>
+    <path d="M1156 520L1137 520L1200 453V477Z"
+          fill="#e1e4e5" opacity=".45"/>
+
+    <!-- FINE EDGE DETAILS -->
+    <path d="M0 180L85 130 M1115 130L1200 180"
+          stroke="#c1c7c9" stroke-opacity=".35"
+          stroke-width="1" fill="none"/>
+    <path d="M0 340L85 390 M1115 390L1200 340"
+          stroke="#c1c7c9" stroke-opacity=".35"
+          stroke-width="1" fill="none"/>
+
+    <!-- STRUCTURAL FRAME -->
+    <path d="M180 48H1020V472H180Z"
+          fill="none" stroke="#899196"
+          stroke-opacity=".15" stroke-width="1"/>
+
+    <path d="M180 48H225 M180 48V93
+             M1020 48H975 M1020 48V93
+             M180 472H225 M180 472V427
+             M1020 472H975 M1020 472V427"
+          fill="none" stroke="#aeb5b8"
+          stroke-opacity=".6" stroke-width="1.2"/>
+
+    <!-- BRAND HEADER -->
+    <text x="88" y="75"
+          fill="#e0e3e4"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="15" font-weight="700"
+          letter-spacing="5">SOHEIL</text>
+
+    <path d="M88 91H145"
+          stroke="#b6bdc0" stroke-width="1.5"/>
+
+    <text x="155" y="95"
+          fill="#737c80"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="9" letter-spacing="2.2">
+      SELECTED PROJECT 001
+    </text>
+
+    <!-- TOP RIGHT TECHNICAL MARKINGS -->
+    <text x="1112" y="72"
+          text-anchor="end"
+          fill="#70797d"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="9" letter-spacing="2">
+      ENGINEERING / 01
+    </text>
+
+    <path d="M1062 85H1112"
+          stroke="#7e878b" stroke-width="1"/>
+
+    <!-- TITLE ACCENT -->
+    <path d="M91 183H124"
+          stroke="#c5cbcd" stroke-width="3"/>
+
+    <path d="M91 192H107"
+          stroke="#777f83" stroke-width="1"/>
+
+    <!-- MAIN TITLE -->
+    <text x="87" y="260"
+          fill="url(#titleMetal)"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="76"
+          font-weight="900"
+          letter-spacing="-2.5"
+          textLength="545"
+          lengthAdjust="spacingAndGlyphs">
+      NITROSPEED
+    </text>
+
+    <!-- TITLE UNDERLINE -->
+    <path d="M91 281H600"
+          stroke="#aeb5b8" stroke-opacity=".45"
+          stroke-width="1"/>
+    <path d="M91 281H260"
+          stroke="#e0e4e5" stroke-opacity=".8"
+          stroke-width="2"/>
+
+    <!-- SUBTITLE -->
+    <text x="92" y="323"
+          fill="#d2d6d7"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="18"
+          font-weight="600"
+          letter-spacing="4">
+      CUSTOM 3D GAME ENGINE
+    </text>
+
+    <!-- SPECIFICATION -->
+    <text x="92" y="365"
+          fill="#818a8e"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="12"
+          font-weight="600"
+          letter-spacing="2.1">
+      C++ / OPENGL / REAL-TIME GRAPHICS
+    </text>
+
+    <!-- TECHNICAL DIVIDER -->
+    <path d="M92 397H570"
+          stroke="#727b7f" stroke-opacity=".4"
+          stroke-width="1"/>
+    <path d="M92 397H142"
+          stroke="#c4cacc" stroke-width="1.5"/>
+
+    <!-- SMALL ENGINEERING DETAIL -->
+    <g fill="#747d81">
+      <circle cx="94" cy="423" r="2"/>
+      <circle cx="106" cy="423" r="2"/>
+      <circle cx="118" cy="423" r="2"/>
+    </g>
+
+    <text x="138" y="427"
+          fill="#6e787c"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="9"
+          letter-spacing="2">
+      PRECISION / PERFORMANCE / CONTROL
+    </text>
+
+    <!-- EMBLEM OUTER GEOMETRY -->
+    <g transform="translate(932 260)">
+
+      <!-- Outer mechanical silhouette -->
+      <path d="M0 -177L132 -113L181 0L132 113L0 177L-132 113L-181 0L-132 -113Z"
+            fill="#161c1f"
+            stroke="#747d81"
+            stroke-width="1.4"/>
+
+      <path d="M0 -177L132 -113L181 0L132 113L0 177L-132 113L-181 0L-132 -113Z"
+            fill="url(#brushed)"
+            opacity=".7"/>
+
+      <!-- Silver outer bevel -->
+      <path d="M0 -155L115 -99L157 0L115 99L0 155L-115 99L-157 0L-115 -99Z"
+            fill="none"
+            stroke="url(#steel)"
+            stroke-width="3"/>
+
+      <!-- Dark inner ring -->
+      <path d="M0 -129L97 -78L131 0L97 78L0 129L-97 78L-131 0L-97 -78Z"
+            fill="#0c1012"
+            stroke="#50595d"
+            stroke-width="1.5"/>
+
+      <!-- Radial steel sections -->
+      <path d="M0 -154L27 -104L0 -76L-27 -104Z"
+            fill="url(#steel)"/>
+      <path d="M154 0L104 27L76 0L104 -27Z"
+            fill="url(#steel)"/>
+      <path d="M0 154L27 104L0 76L-27 104Z"
+            fill="url(#steelLight)"/>
+      <path d="M-154 0L-104 27L-76 0L-104 -27Z"
+            fill="url(#steelLight)"/>
+
+      <!-- Inner angular mechanism -->
+      <path d="M-91 -63L-34 -111L-34 -79L-72 -44Z"
+            fill="#c1c7c9"/>
+      <path d="M91 -63L34 -111L34 -79L72 -44Z"
+            fill="#515a5e"/>
+
+      <path d="M-91 63L-34 111L-34 79L-72 44Z"
+            fill="#515a5e"/>
+      <path d="M91 63L34 111L34 79L72 44Z"
+            fill="#c1c7c9"/>
+
+      <!-- Main motion-inspired emblem -->
+      <path d="M-83 -28L-30 -83L-30 -28L19 -28L19 -55L83 0L19 55L19 28L-30 28L-30 83L-83 28Z"
+            fill="url(#steelLight)"
+            stroke="#d8dddf"
+            stroke-opacity=".65"
+            stroke-width="1.2"/>
+
+      <!-- Central negative space -->
+      <path d="M-30 -14H43L59 0L43 14H-30Z"
+            fill="#111719"/>
+
+      <!-- Internal mechanical core -->
+      <path d="M-13 -13L13 -13L28 0L13 13H-13L-28 0Z"
+            fill="url(#steel)"
+            stroke="#e3e6e7"
+            stroke-opacity=".6"
+            stroke-width=".8"/>
+
+      <!-- Motion cuts -->
+      <path d="M-82 -29L-48 -29L-30 -47V-28L-62 0L-30 28V47L-48 29H-82Z"
+            fill="#272e31"/>
+      <path d="M82 29L48 29L30 47V28L62 0L30 -28V-47L48 -29H82Z"
+            fill="#272e31"/>
+
+      <!-- Precision center -->
+      <circle cx="0" cy="0" r="8"
+              fill="#111719"
+              stroke="#d4d9da"
+              stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="2"
+              fill="#e8ebec"/>
+
+      <!-- Mechanical reference marks -->
+      <path d="M0 -188V-172 M0 172V188
+               M192 0H176 M-192 0H-176"
+            stroke="#b8bec0"
+            stroke-opacity=".65"
+            stroke-width="1"/>
+
+      <circle cx="0" cy="-177" r="2"
+              fill="#d4d8da"/>
+      <circle cx="0" cy="177" r="2"
+              fill="#d4d8da"/>
+
+      <!-- Fine inner ring -->
+      <circle cx="0" cy="0" r="111"
+              fill="none"
+              stroke="#8e979b"
+              stroke-opacity=".35"
+              stroke-dasharray="2 7"
+              stroke-width="1"/>
+
+    </g>
+
+    <!-- EMBLEM CAPTION -->
+    <path d="M822 451H1042"
+          stroke="#899195"
+          stroke-opacity=".35"
+          stroke-width="1"/>
+
+    <text x="932" y="469"
+          text-anchor="middle"
+          fill="#929b9f"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="9"
+          letter-spacing="3">
+      MECHANICAL / MOTION
+    </text>
+
+    <!-- BOTTOM FOOTER -->
+    <path d="M88 476H1112"
+          stroke="#a0a8ab"
+          stroke-opacity=".2"
+          stroke-width="1"/>
+
+    <text x="88" y="496"
+          fill="#697377"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="9"
+          letter-spacing="2">
+      SOHEIL
+    </text>
+
+    <text x="1112" y="496"
+          text-anchor="end"
+          fill="#697377"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="9"
+          letter-spacing="2">
+      NITROSPEED / 001
+    </text>
+
+    <!-- FRAME CORNER MICRO DETAILS -->
+    <g fill="none" stroke="#b8c0c3"
+       stroke-opacity=".5" stroke-width="1">
+      <path d="M70 110H85 M70 110V125"/>
+      <path d="M1130 110H1115 M1130 110V125"/>
+      <path d="M70 410H85 M70 410V395"/>
+      <path d="M1130 410H1115 M1130 410V395"/>
+    </g>
+
+  </g>
+</svg>
